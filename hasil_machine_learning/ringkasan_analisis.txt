@@ -1,0 +1,7 @@
+Normal/Test (106) (106.mat): RPM=1772.0, RMS=0.2929, Kurtosis=2.542
+Inner Race Fault (109) (109.mat): RPM=1796.0, RMS=0.5880, Kurtosis=3.027
+Inner Race/Test (119) (119.mat): RPM=1772.0, RMS=0.1391, Kurtosis=-0.036
+Ball Fault (122) (122.mat): RPM=1796.0, RMS=0.1494, Kurtosis=0.149
+Ball/Test (131) (131.mat): RPM=1773.0, RMS=0.5919, Kurtosis=4.595
+Outer Race Fault (135) (135.mat): RPM=1796.0, RMS=1.2580, Kurtosis=3.742
+Normal (97) (97.mat): RPM=1796.0, RMS=0.0738, Kurtosis=-0.236
